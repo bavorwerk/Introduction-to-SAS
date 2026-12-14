@@ -1,0 +1,40 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          * m01-5507-vorwerk-permanent-storage.sas
+5          * author: Steve Simon and Blake Vorwerk
+6          * date created: 2021-09-01
+7          * purpose: to store data set in a permanent location
+8          * license: public domain;
+9
+10         %let path=.;
+11
+12         libname perm "&path";
+NOTE: Libref PERM was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_f9984a987ded44dc99239634e8c549d3
+13
+14         data perm.simple_example;
+15         	input x y;
+16         	datalines;
+20         ;
+21
+
+NOTE: The data set PERM.SIMPLE_EXAMPLE has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+22         proc print
+23         	data=perm.simple_example(obs=1);
+24         	title1 "First row";
+25         run;
+
+NOTE: There were 1 observations read from the data set PERM.SIMPLE_EXAMPLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

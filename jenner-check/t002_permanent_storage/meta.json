@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_permanent_storage",
+  "source_file": "m01-5507-vorwerk-permanent-storage.sas",
+  "source_blob_sha": "01714b9d76738e2900d3e305ab96c1840317d8df",
+  "source_commit": "26dfee693e15f491686cde7c59cdd38b5a560dfb",
+  "notes": "Only edit: path macro set to \".\" and libname points at it instead of q:/ drive."
+}
