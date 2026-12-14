@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-14T16:53:17.910811Z",
+  "_captured_run_id": "r_6ac6e5cd64294d43a55fd520ec1bf087",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set PERM.SIMPLE_EXAMPLE has 3 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

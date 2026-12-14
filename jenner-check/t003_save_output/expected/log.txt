@@ -1,0 +1,47 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          * m01-5507-vorwerk-save-output.sas
+5          * author: Steve Simon and Blake Vorwerk
+6          * date created: 2021-09-01
+7          * purpose: to create a permanent dataset
+8          * license: public domain;
+9
+10         %let path=.;
+11
+12         libname perm "&path";
+NOTE: Libref PERM was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_6ac6e5cd64294d43a55fd520ec1bf087
+13
+14         ods pdf file=
+15         	"&path/m01-5507-vorwerk-save-output.pdf";
+16
+17         data perm.simple_example;
+18         	input x y;
+19         	datalines;
+23         ;
+24
+
+NOTE: The data set PERM.SIMPLE_EXAMPLE has 3 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25         proc print
+26         	data=perm.simple_example(obs=1);
+27         	title1 "First row of data";
+28         run;
+
+NOTE: There were 1 observations read from the data set PERM.SIMPLE_EXAMPLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         ods pdf close;
+NOTE: ODS PDF: rendering images at 150 DPI.
+NOTE: ODS PDF: wrote report to /tmp/work/r_6ac6e5cd64294d43a55fd520ec1bf087/m01-5507-vorwerk-save-output.pdf.

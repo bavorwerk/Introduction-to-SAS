@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_save_output",
+  "source_file": "m01-5507-vorwerk-save-output.sas",
+  "source_blob_sha": "585e626618444ea9cba7a30c511c21036418593e",
+  "source_commit": "26dfee693e15f491686cde7c59cdd38b5a560dfb",
+  "notes": "Only edit: path macro set to \".\" and libname/ods pdf paths relative instead of q:/ drive."
+}

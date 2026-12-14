@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_re_use",
+  "source_file": "m01-5507-vorwerk-re-use.sas",
+  "source_blob_sha": "7e0116b18f2537cb6aa75b40065ae22af9d4ea4a",
+  "source_commit": "26dfee693e15f491686cde7c59cdd38b5a560dfb",
+  "notes": "Same path edit as permanent-storage; autoexec recreates perm.simple_example with the rows from permanent-storage."
+}
